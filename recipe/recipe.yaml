@@ -6,7 +6,7 @@ context:
   pip_args: pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check --check-build-dependencies
   python_check_max: "3.15"
   # only barely tested by import
-  linkml_runtime_min: "1.12.1"
+  linkml_runtime_min: "1.12.2"
   # semi-tested by import in extras
   numpydantic_min: "1.10.0"
   pandera_min: "0.33.1"
